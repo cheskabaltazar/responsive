@@ -1,0 +1,142 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.logo {
+  width: 200px;
+  height: 50px;
+  margin: 20px 40px;
+  display: block;
+}
+
+h1 {
+    font-family: sans-serif;
+  font-size: 80px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 40px 40px;
+ 
+}
+
+h1 span {
+  color: #2b2f9b;
+}
+.card{
+    display: flex;
+  align-items: flex-start;
+ margin: 40px;
+  
+}
+
+.leftcard,
+.rightcard {
+    display: flex;
+  align-items: flex-start;
+  max-width: 500px;
+  margin: 40px;
+}
+
+.leftcard img{
+    width: 225px;
+  height: 150;
+  border-radius: 6px;
+  margin-right: 20px;
+  object-fit: cover;
+  
+
+}
+.rightcard img {
+  width: 225px;
+  height: 150px;
+  border-radius: 6px;
+  margin-left: 50px;
+  object-fit: cover;
+  
+}
+.sence h2{
+    font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  
+
+ 
+
+}
+.sen h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 10px 20px;
+  
+  
+  
+}
+
+.card-text{
+    font-size: 14px;
+  line-height: 1.5;
+  margin:0;
+  
+}
+
+.sen p {
+  font-size: 14px;
+  line-height: 1.5;  
+  margin: 0 0 0 20px;
+  
+}
+
+footer {
+  margin-top: 40px;
+  text-align: right;
+  padding: 20px 40px;
+}
+
+footer p {
+  color: darkblue;
+  font-weight: 500;
+}
+@media(max-width:1024px) {
+  .leftcard,
+  .rightcard{
+    flex-flow: column;
+    align-items: center;
+  }
+  .logo{
+    flex-flow: column;
+    align-items: center;
+
+  }
+  h1{
+    flex-flow: column;
+    align-items: center;
+  }
+  .leftcard img{
+    flex-flow: column;
+    align-items: center;
+  }
+  .rightcard img{
+    flex-flow: column;
+    align-items: center;
+  }
+  .sence h2{
+    flex-flow: column;
+    align-items: center;
+  }
+  .sen h2{
+    flex-flow: column;
+    align-items: center;
+  }
+  .card-text{
+    flex-flow: column;
+    align-items: center;
+  }
+  .sen p{
+    flex-flow: column;
+    align-items: center;
+  }
+  footer{
+    flex-flow: column;
+    align-items: center;
+  }
+}
